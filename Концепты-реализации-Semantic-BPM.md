@@ -2,7 +2,7 @@
 В рамках проекта могут быть разные концепты построения семантического BPM. Выделим Базовый и Альтернативные. 
 Предлагается идти параллельно: теоретическая проработка предложений по альтернативным концептам и практическое кодирование MVP 0.1 на основе Базового концепта. 
 ## Базовый концепт 
-Рассмотрен в [arisLDconcept.md](https://github.com/bpmbpm/doc/blob/main/Project/SemanticBPM/method/arisLDconcept.md)  
+Базовый концепт проекта Semantic BPM рассмотрен в [arisLDconcept.md](https://github.com/bpmbpm/doc/blob/main/Project/SemanticBPM/method/arisLDconcept.md)  
 Основные его составляющие: ARIS-based & RDF-based  
 Замечания к нему:
 1. замечание 1 ...
