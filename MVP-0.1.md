@@ -18,7 +18,9 @@ Minimal Viable Product (минимально жизнеспособный про
 Более менее понятная картинка будет тогда, когда получим:
 1. Набор из 10 файлов графических схем процессов (SVG, drawio, yEd не важно, главное чтобы встраиваемый viewer был).   
 2. К ним 10 файлов TriG плюс один сводный - как дерево процессов (по нему построим treeview), см. [ProcessMetaModel / Repo MetaModel](https://github.com/bpmbpm/SemanticBPM/blob/main/method/process_codification/ProcessMetaModel.md)   
-3. Все это отобразим в оболочке типа aris publish. 
-Коряво, но это уже представил в [concept.md](https://github.com/bpmbpm/SemanticBPM/blob/main/MVP/concept.md)   
+3. Все это отобразим в оболочке типа aris publisher. 
+Коряво, но это уже представил в [concept.md](https://github.com/bpmbpm/doc/blob/main/Project/SemanticBPM/design/mainGUI.md)   
 
-Сам редактор на первом этапе не столь важен. Главное парсер и viewer графических файлов, встраиваемый в iframe например. Плюс окошко пока просто с sparql. 
+Сам редактор на первом этапе не столь важен. Главное парсер и viewer графических файлов, встраиваемый в iframe например [bpmbpm.github.io/doc/](https://bpmbpm.github.io/doc/)
+
+Плюс окошко пока просто с sparql. 
