@@ -3,7 +3,8 @@
 Minimal Viable Product (минимально жизнеспособный продукт).
 Информация:
 1. [коротко из Цели проекта](https://github.com/bpmbpm/SemanticBPM/tree/main?tab=readme-ov-file#mvp)
-2. [образ MVP в upd1 к ontology/smer44](https://github.com/bpmbpm/SemanticBPM/blob/main/ontology/smer44/README.md#mvp). К этому повествованию: В MVP я бы сделал упор (на старте проекта) на максимальное упрощение и использование уже готовых компонентов.
+2. [Комментарий к MVP из upd1 к предложению smer44](https://github.com/bpmbpm/SemanticBPM/wiki/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%82%D1%8B-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-Semantic-BPM#a111-mvp-01). 
+К этому повествованию: В MVP я бы сделал упор (на старте проекта) на максимальное упрощение и использование уже готовых компонентов.
 Условно говоря: "обучить" бизнес-процессы маскироваться в rdf триплеты: rdf-based навигатор по процессам и их элементам (в рамках ARIS - системы).  
 Бизнес-процессы - громкое название, но на примере VAD оно очень узкое и конкретное [VAD-процесс](https://github.com/bpmbpm/SemanticBPM/blob/main/ontology/smer44/concepts.md#upd1-bpmbpm), см. [примеры VAD](https://github.com/bpmbpm/SemanticBPM/blob/main/docs/VAD/aboutVAD.md)
 
