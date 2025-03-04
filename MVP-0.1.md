@@ -31,7 +31,9 @@ _Ок то есть окно редактора такое что treeview мо�
 3. Все это отобразим в оболочке типа aris publisher. 
 Коряво, но см. [mainGUI.md](https://github.com/bpmbpm/doc/blob/main/Project/SemanticBPM/design/mainGUI.md)   
 
-Сам редактор на первом этапе не столь важен. Главное парсер и viewer графических файлов, встраиваемый в iframe например [bpmbpm.github.io/doc/](https://bpmbpm.github.io/doc/)
+Сам редактор на первом этапе не столь важен. Главное парсер и viewer графических файлов, встраиваемый в iframe например [bpmbpm.github.io/doc/]
+(https://bpmbpm.github.io/doc/)
+(а там будет изменения визуала и кода на лету? потому что даже в моём убогом GUI уже так есть.
 
 Плюс окошко пока просто с sparql. 
 ### upd smer44
