@@ -1,7 +1,7 @@
 ## Концепт MVP v0.1
 Minimal Viable Product / минимально жизнеспособный продукт (ранее папка MVP).   
 Кратко: повторить [ARIS Publisher](http://www.bpm.processoffice.ru/), см. предложения по дизайну [mainGUI.md](https://github.com/bpmbpm/doc/blob/main/Project/SemanticBPM/design/mainGUI.md), т.е. ARIS-based систему.  
-Однако "под капотом" разместить Linked Data (RDF-based). Все это только в объема VAD.
+Однако "под капотом" разместить Linked Data (RDF-based). Все это только в объема VAD и с минимальной функциональностью.
 
 Информация:
 1. [Коротко из Цели проекта](https://github.com/bpmbpm/SemanticBPM/tree/main?tab=readme-ov-file#mvp)
