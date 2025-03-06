@@ -5,6 +5,7 @@
 **Рис. TreeView from TriG**  
 В идеале SPARQL запросы в n3.js (rdflib.js не поддерживает TriG), формирование TreeView тоже желательно через js-библиотеку. Конечно TreeView не теги ul и li и CSS [как тут](https://www.w3schools.com/howto/howto_js_treeview.asp), а типа [такого](https://github.com/justinchmura/js-treeview).  
 
-Сборку можно складывать в implementations: https://github.com/bpmbpm/SemanticBPM/tree/main/implementations/treeview   
-Примеры TreeView можно положить в samples: https://github.com/bpmbpm/SemanticBPM/tree/main/samples/treeview  
-Требования можно детализировать в requirements https://github.com/bpmbpm/SemanticBPM/blob/main/requirements/treeview.md  
+Папки:
+- Сборку можно складывать в implementations: https://github.com/bpmbpm/SemanticBPM/tree/main/implementations/treeview   
+- Примеры TreeView можно положить в samples: https://github.com/bpmbpm/SemanticBPM/tree/main/samples/treeview  
+- Требования можно детализировать в requirements: https://github.com/bpmbpm/SemanticBPM/blob/main/requirements/treeview.md  
