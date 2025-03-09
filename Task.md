@@ -1,6 +1,6 @@
 # Task1 TreeView_TriG
 **Общая постановка задачи TreeView from TriG**  
-
+visioOntoVAD_VAD3b.vsdm лист trig  
 Создать вручную (без парсинга графических форматов и генерации TriG) набор TriG и по ним построить TreeView: 
 ![TreeView from TriG](https://github.com/bpmbpm/SemanticBPM/blob/main/docs/images/process_codification/task1.png)  
 **Рис. TreeView from TriG**  
