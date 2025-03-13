@@ -2,9 +2,10 @@
 Minimal Viable Product / минимально жизнеспособный продукт (ранее папка MVP).   
 Кратко: повторить [ARIS Publisher](http://www.bpm.processoffice.ru/), см. предложения по дизайну [mainGUI.md](https://github.com/bpmbpm/doc/blob/main/Project/SemanticBPM/design/mainGUI.md), т.е. ARIS-based систему.  
 Однако "под капотом" разместить Linked Data (RDF-based). Все это только в объема VAD и с минимальной функциональностью.  
-Совсем [первый шаг:](https://github.com/bpmbpm/SemanticBPM/blob/main/requirements/gui.md#%D0%BC%D0%B8%D0%BA%D1%80%D0%BE---%D1%88%D0%B0%D0%B6%D0%BE%D0%BA-%D1%85%D0%BE%D1%82%D1%8C-%D0%BA-%D1%87%D0%B5%D0%BC%D1%83-%D1%82%D0%BE)
+Совсем [первый шаг:](https://github.com/bpmbpm/SemanticBPM/blob/main/requirements/gui.md#%D0%BC%D0%B8%D0%BA%D1%80%D0%BE---%D1%88%D0%B0%D0%B6%D0%BE%D0%BA-%D1%85%D0%BE%D1%82%D1%8C-%D0%BA-%D1%87%D0%B5%D0%BC%D1%83-%D1%82%D0%BE)  
 Информация:
-1. [Коротко из Цели проекта](https://github.com/bpmbpm/SemanticBPM/tree/main?tab=readme-ov-file#mvp)
+1. [Коротко из Цели проекта](https://github.com/bpmbpm/SemanticBPM/tree/main?tab=readme-ov-file#mvp)  
+1.1 Совсем [первый шаг:](https://github.com/bpmbpm/SemanticBPM/blob/main/requirements/gui.md#%D0%BC%D0%B8%D0%BA%D1%80%D0%BE---%D1%88%D0%B0%D0%B6%D0%BE%D0%BA-%D1%85%D0%BE%D1%82%D1%8C-%D0%BA-%D1%87%D0%B5%D0%BC%D1%83-%D1%82%D0%BE)  
 2. [Базовый технологический концепт на примере VAD, arisLDconcept.md](https://github.com/bpmbpm/doc/blob/main/Project/SemanticBPM/method/arisLDconcept.md) 
 3. [Детализация A1.1.1 MVP 0.1 в Комментарии к MVP из upd1 к предложению smer44](https://github.com/bpmbpm/SemanticBPM/wiki/%D0%9A%D0%BE%D0%BD%D1%86%D0%B5%D0%BF%D1%82%D1%8B-%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-Semantic-BPM#a111-mvp-01). 
 К этому повествованию: В MVP сделать упор (на старте проекта) на максимальное упрощение и использование уже готовых компонентов.
