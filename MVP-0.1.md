@@ -2,7 +2,6 @@
 Minimal Viable Product / минимально жизнеспособный продукт (ранее папка MVP).   
 Кратко: повторить [ARIS Publisher](http://www.bpm.processoffice.ru/), см. предложения по дизайну [mainGUI.md](https://github.com/bpmbpm/doc/blob/main/Project/SemanticBPM/design/mainGUI.md), т.е. ARIS-based систему.  
 Однако "под капотом" разместить Linked Data (RDF-based). Все это только в объема VAD и с минимальной функциональностью.  
-Совсем [первый шаг:](https://github.com/bpmbpm/SemanticBPM/blob/main/requirements/gui.md#%D0%BC%D0%B8%D0%BA%D1%80%D0%BE---%D1%88%D0%B0%D0%B6%D0%BE%D0%BA-%D1%85%D0%BE%D1%82%D1%8C-%D0%BA-%D1%87%D0%B5%D0%BC%D1%83-%D1%82%D0%BE)  
 Информация:
 1. [Коротко из Цели проекта](https://github.com/bpmbpm/SemanticBPM/tree/main?tab=readme-ov-file#mvp)  
 1.1 Совсем [первый шаг:](https://github.com/bpmbpm/SemanticBPM/blob/main/requirements/gui.md#%D0%BC%D0%B8%D0%BA%D1%80%D0%BE---%D1%88%D0%B0%D0%B6%D0%BE%D0%BA-%D1%85%D0%BE%D1%82%D1%8C-%D0%BA-%D1%87%D0%B5%D0%BC%D1%83-%D1%82%D0%BE)  
