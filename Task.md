@@ -11,3 +11,4 @@ visioOntoVAD_VAD3b.vsdm лист trig
 - Примеры TreeView можно положить в samples: https://github.com/bpmbpm/SemanticBPM/tree/main/samples/treeview  
 - Требования можно детализировать в requirements: https://github.com/bpmbpm/SemanticBPM/blob/main/requirements/treeview.md  
 
+https://github.com/bpmbpm/doc/tree/main/test/treeview/jsTree_n3/2
